@@ -7,6 +7,18 @@
 Mac'in çentiğini hızlı bir araç kutusuna çeviren menü çubuğu uygulaması.
 Çentiği olmayan Mac'lerde sahte bir çentik çizer (ayarlardan gizlenebilir).
 
+SwiftUI ve AppKit ile yazılmış, macOS 15+ için yerel bir uygulama. Projelerini tek tıkla çalıştıran bir geliştirici
+paneli, medya kontrolleri, pano geçmişi ve sistem ayarlarını ekranın tepesindeki çentikte bir araya getiriyor.
+
+![Eave: çentikte medya paneli](docs/gorseller/01-cevik.jpg)
+
+| | |
+|---|---|
+| ![Projeler](docs/gorseller/02-projeler.jpg) | ![Araçlar](docs/gorseller/04-araclar.jpg) |
+| ![Süsler](docs/gorseller/06-susler.jpg) | ![Kaplamalar](docs/gorseller/07-kaplamalar.jpg) |
+
+Geliştiren: [Samet Altunkanat](https://sametaltunkanat.me)
+
 ## Çalıştırma
 
 1. `Nook.xcodeproj` dosyasını Xcode'da aç
